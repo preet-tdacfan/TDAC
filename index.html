@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Amazing Digital Hangout 🎪</title>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    canvas {
+      display: block;
+    }
+
+    #welcome {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      color: white;
+      background: #8b35c9;
+      padding: 12px 20px;
+      border-radius: 15px;
+      z-index: 1;
+    }
+  </style>
+
+  <!-- Connect the Three.js library -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+
+<body>
+
+  <div id="welcome">
+    🎪 Welcome to The Amazing Digital Hangout!
+  </div>
+
+  <!-- Start our 3D game -->
+  <script type="module" src="game.js"></script>
+
+</body>
+</html>
